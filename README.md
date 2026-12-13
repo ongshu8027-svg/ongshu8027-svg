@@ -105,6 +105,7 @@
 
 <a href="mailto:ongshu8027@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://ongshu8027-svg.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://nice-sale-e10.notion.site/df5097efeaa3839fad56019ca33638b2"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/></a>
 
 </div>
 
